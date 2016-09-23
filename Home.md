@@ -11,3 +11,4 @@ Some useful links:
 7. [Compresión Lossy de Imágenes en el Dominio Wavelet](http://www.ual.es/~vruiz/Docencia/Apuntes/Coding/Image/Image-Compression-Lab/index.html).
 8. [Wavelet Filter Banks in Perceptual Audio Coding](http://etd.uwaterloo.ca/etd/scplee2003.pdf).
 9. [A Scalable and Progressive Audio Codec](http://isdl.ee.washington.edu/projects/audiocodec/vintonatlasicassp2001.pdf).
+10. [Progressive Audio Coding](https://sites.google.com/site/sviridov86/).
