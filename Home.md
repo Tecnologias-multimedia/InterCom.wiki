@@ -9,3 +9,4 @@ Some useful links:
 5. [Text coding](http://www.ual.es/~vruiz/Docencia/Apuntes/Coding/Text/index.html).
 6. [Audio Coding Fundamentals](http://www.ual.es/~vruiz/Docencia/Apuntes/Coding/Audio/00-Fundamentals/index.html).
 7. [Compresión Lossy de Imágenes en el Dominio Wavelet](http://www.ual.es/~vruiz/Docencia/Apuntes/Coding/Image/Image-Compression-Lab/index.html).
+8. [Wavelet Filter Banks in Perceptual Audio Coding](http://etd.uwaterloo.ca/etd/scplee2003.pdf).
