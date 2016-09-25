@@ -1,4 +1,5 @@
-% Welcome to the intercom wiki!
+Welcome to the intercom wiki!
+***
 
 # Sender algorithm (audio):
 
