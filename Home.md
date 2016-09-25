@@ -1,9 +1,8 @@
-Welcome to the intercom wiki!
-***
+# Welcome to the intercom wiki!
 
-# Sender algorithm (audio):
+## Sender algorithm (audio):
 
-## Input:
+### Input:
 
 1. P = number of bit-planes in the DWT domain.
 2. D = number of DWT levels.
