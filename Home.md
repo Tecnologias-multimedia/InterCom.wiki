@@ -8,7 +8,7 @@
 2. D = number of DWT levels.
 3. N = number of samples processed per iteration.
 
-## Steps:
+### Steps:
 
 0. X <- P-1.
 1. Capture N samples.
@@ -18,16 +18,16 @@
 6. Receive the number of packets X transmitted on time (before the maximum latency).
 7. Go to step 1.
 
-Receiver algorithm (audio):
+## Receiver algorithm (audio):
 
-Input:
+### Input:
 
 1. P = number of bit-planes in the DWT domain.
 2. D = number of DWT levels.
 3. L = latency of the encoding system in seconds.
 4. N = number of samples processed per iteration.
 
-Steps:
+### Steps:
 
 1. X <- 0.
 2. while iteration_time < L:
@@ -39,7 +39,7 @@ Steps:
 5. Play the array of samples.
 6. Go to step 1.
 
-Some useful links:
+## Some useful links:
 
 1. [Audio Compression using Wavelet Techniques](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.726.2943&rep=rep1&type=pdf).
 2. [High-Quality  Audio  Compression Using  an  Adaptive  Wavelet  Packet Decomposition and Psychoacoustic Modeling](http://profesores.elo.utfsm.cl/~mzanartu/IPD414/Docs/Srinivasan%20and%20Jamieson.pdf).
