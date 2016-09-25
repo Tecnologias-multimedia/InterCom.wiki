@@ -31,9 +31,9 @@
 
 1. X <- 0.
 2. while iteration_time < L:
-    2.1. Receive a packet.
-    2.2. X <- X+1.
-    2.3. Progressively reconstruct the array of N DWT coefficients.
+    1. Receive a packet.
+    2. X <- X+1.
+    3. Progressively reconstruct the array of N DWT coefficients.
 3. Send X.
 4. Compute the D-levels inverse DWT.
 5. Play the array of samples.
