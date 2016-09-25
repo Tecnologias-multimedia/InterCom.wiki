@@ -1,14 +1,14 @@
-Welcome to the intercom wiki!
+% Welcome to the intercom wiki!
 
-Sender algorithm (audio):
+# Sender algorithm (audio):
 
-Input:
+## Input:
 
 1. P = number of bit-planes in the DWT domain.
 2. D = number of DWT levels.
 3. N = number of samples processed per iteration.
 
-Steps:
+## Steps:
 
 0. X <- P-1.
 1. Capture N samples.
