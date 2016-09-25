@@ -4,18 +4,18 @@
 
 ### Input:
 
-1. P = number of bit-planes in the DWT domain.
-2. D = number of DWT levels.
-3. N = number of samples processed per iteration.
+1. <a href="https://www.codecogs.com/eqnedit.php?latex=P" target="_blank"><img src="https://latex.codecogs.com/png.latex?P" title="P" /></a> = number of bit-planes in the DWT domain.
+2. <a href="https://www.codecogs.com/eqnedit.php?latex=D" target="_blank"><img src="https://latex.codecogs.com/png.latex?D" title="D" /></a> = number of DWT levels.
+3. <a href="https://www.codecogs.com/eqnedit.php?latex=N" target="_blank"><img src="https://latex.codecogs.com/png.latex?N" title="N" /></a> = number of samples processed per iteration.
 
 ### Steps:
 
-0. X <- P-1.
-1. Capture N samples.
-2. Compute the D-levels DWT of the array of samples. The DWT should be orthogonal.
-3. Compress the samples (now represented by an array of DWT coefficients) using a bit-plane encoder. Supose P planes. Generate a packet of code-stream for every plane of bits.
-5. Send X+1 packets.
-6. Receive the number of packets X transmitted on time (before the maximum latency).
+0. <a href="https://www.codecogs.com/eqnedit.php?latex=X&space;\leftarrow&space;P-1" target="_blank"><img src="https://latex.codecogs.com/png.latex?X&space;\leftarrow&space;P-1" title="X \leftarrow P-1" /></a>.
+1. Capture <a href="https://www.codecogs.com/eqnedit.php?latex=N" target="_blank"><img src="https://latex.codecogs.com/png.latex?N" title="N" /></a> samples.
+2. Compute the <a href="https://www.codecogs.com/eqnedit.php?latex=D" target="_blank"><img src="https://latex.codecogs.com/png.latex?D" title="D" /></a>-levels DWT of the array of samples. The DWT should be orthogonal.
+3. Compress the samples (now represented by an array of DWT coefficients) using a bit-plane encoder. Supose <a href="https://www.codecogs.com/eqnedit.php?latex=P target="_blank"><img src="https://latex.codecogs.com/png.latex?P" title="P" /></a> planes. Generate a packet of code-stream for every plane of bits.
+5. Send <a href="https://www.codecogs.com/eqnedit.php?latex=X&plus;1" target="_blank"><img src="https://latex.codecogs.com/png.latex?X&plus;1" title="X+1" /></a> packets.
+6. Receive the number of packets <a href="https://www.codecogs.com/eqnedit.php?latex=X" target="_blank"><img src="https://latex.codecogs.com/png.latex?X" title="X" /></a> transmitted on time (before the maximum latency).
 7. Go to step 1.
 
 ## Receiver algorithm (audio):
