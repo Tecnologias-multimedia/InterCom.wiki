@@ -6,7 +6,7 @@ Input:
 
 1. P = number of bit-planes in the DWT domain.
 2. D = number of DWT levels.
-4. N = number of samples processed per iteration.
+3. N = number of samples processed per iteration.
 
 Steps:
 
@@ -14,8 +14,8 @@ Steps:
 1. Capture N samples.
 2. Compute the D-levels DWT of the array of samples. The DWT should be orthogonal.
 3. Compress the samples (now represented by an array of DWT coefficients) using a bit-plane encoder. Supose P planes. Generate a packet of code-stream for every plane of bits.
-5. Send X+1 packets over UDP.
-6. Receive (over UDP) the number of packets X transmitted on time (before the maximum latency).
+5. Send X+1 packets.
+6. Receive the number of packets X transmitted on time (before the maximum latency).
 7. Go to step 1.
 
 Receiver algorithm (audio):
@@ -27,6 +27,17 @@ Input:
 3. L = latency of the encoding system in seconds.
 4. N = number of samples processed per iteration.
 
+Steps:
+
+1. X <- 0.
+2. while iteration_time < L:
+    2.1. Receive a packet.
+    2.2. X <- X+1.
+    2.3. Progressively reconstruct the array of N DWT coefficients.
+3. Send X.
+4. Compute the D-levels inverse DWT.
+5. Play the array of samples.
+6. Go to step 1.
 
 Some useful links:
 
