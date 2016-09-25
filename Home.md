@@ -22,20 +22,20 @@
 
 ### Input:
 
-1. P = number of bit-planes in the DWT domain.
-2. D = number of DWT levels.
-3. L = latency of the encoding system in seconds.
-4. N = number of samples processed per iteration.
+1. <a href="https://www.codecogs.com/eqnedit.php?latex=P" target="_blank"><img src="https://latex.codecogs.com/png.latex?P" title="P" /></a> = number of bit-planes in the DWT domain.
+2. <a href="https://www.codecogs.com/eqnedit.php?latex=D" target="_blank"><img src="https://latex.codecogs.com/png.latex?D" title="D" /></a> = number of DWT levels.
+3. <a href="https://www.codecogs.com/eqnedit.php?latex=L" target="_blank"><img src="https://latex.codecogs.com/png.latex?L" title="L" /></a> = latency of the encoding system in seconds.
+4. <a href="https://www.codecogs.com/eqnedit.php?latex=N" target="_blank"><img src="https://latex.codecogs.com/png.latex?N" title="N" /></a> = number of samples processed per iteration.
 
 ### Steps:
 
-1. X <- 0.
-2. while iteration_time < L:
+1. <a href="https://www.codecogs.com/eqnedit.php?latex=X&space;\leftarrow&space;0" target="_blank"><img src="https://latex.codecogs.com/png.latex?X&space;\leftarrow&space;0" title="X \leftarrow 0" /></a>.
+2. while iteration_time < <a href="https://www.codecogs.com/eqnedit.php?latex=L" target="_blank"><img src="https://latex.codecogs.com/png.latex?L" title="L" /></a>:
     1. Receive a packet.
-    2. X <- X+1.
-    3. Progressively reconstruct the array of N DWT coefficients.
-3. Send X.
-4. Compute the D-levels inverse DWT.
+    2. <a href="https://www.codecogs.com/eqnedit.php?latex=X&space;\leftarrow&space;X&plus;1" target="_blank"><img src="https://latex.codecogs.com/png.latex?X&space;\leftarrow&space;X&plus;1" title="X \leftarrow X+1" /></a>.
+    3. Progressively reconstruct the array of <a href="https://www.codecogs.com/eqnedit.php?latex=N" target="_blank"><img src="https://latex.codecogs.com/png.latex?N" title="N" /></a> DWT coefficients.
+3. Send <a href="https://www.codecogs.com/eqnedit.php?latex=X" target="_blank"><img src="https://latex.codecogs.com/png.latex?X" title="X" /></a>.
+4. Compute the <a href="https://www.codecogs.com/eqnedit.php?latex=D" target="_blank"><img src="https://latex.codecogs.com/png.latex?D" title="D" /></a>-levels inverse DWT.
 5. Play the array of samples.
 6. Go to step 1.
 
