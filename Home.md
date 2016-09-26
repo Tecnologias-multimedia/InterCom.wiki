@@ -16,7 +16,7 @@
 3. Compress the samples (now represented by an array of DWT coefficients) using a bit-plane encoder. Supose <a href="https://www.codecogs.com/eqnedit.php?latex=P target="_blank"><img src="https://latex.codecogs.com/png.latex?P" title="P" /></a> planes. Generate a packet of code-stream for every plane of bits.
 5. Send <a href="https://www.codecogs.com/eqnedit.php?latex=X&plus;1" target="_blank"><img src="https://latex.codecogs.com/png.latex?X&plus;1" title="X+1" /></a> packets.
 6. Receive the number of packets <a href="https://www.codecogs.com/eqnedit.php?latex=X" target="_blank"><img src="https://latex.codecogs.com/png.latex?X" title="X" /></a> transmitted on time (before the maximum latency).
-7. Go to step 1.
+7. Go to step 2.
 
 ## Receiver algorithm (audio):
 
